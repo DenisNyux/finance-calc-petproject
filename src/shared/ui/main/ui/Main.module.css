@@ -1,0 +1,50 @@
+.main {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 2rem;
+  box-sizing: border-box;
+  background-color: var(--bg-primary);
+}
+
+.main:focus-visible {
+  outline: 2px solid var(--focus-color);
+  outline-offset: -2px;
+  border-radius: 0.25rem;
+}
+
+.main:focus {
+  scroll-margin-top: 1rem;
+}
+
+@media (prefers-contrast: high) {
+  .main {
+    border: 1px solid var(--border-color);
+  }
+
+  .main:focus-visible {
+    outline-width: 3px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .main {
+    scroll-behavior: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .main {
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .main {
+    padding: 1rem;
+  }
+}
+

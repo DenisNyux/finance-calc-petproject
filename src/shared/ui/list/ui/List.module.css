@@ -1,0 +1,31 @@
+.list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ordered {
+  list-style-type: decimal;
+  padding-left: 1.5rem;
+}
+
+.unordered {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .ordered,
+  .unordered {
+    padding-left: 1.25rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .ordered,
+  .unordered {
+    padding-left: 1rem;
+  }
+}
+

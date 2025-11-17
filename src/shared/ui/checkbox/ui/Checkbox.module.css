@@ -1,0 +1,124 @@
+.checkboxWrapper {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  cursor: pointer;
+}
+
+.checkbox {
+  width: 1.25rem;
+  height: 1.25rem;
+  margin: 0;
+  cursor: pointer;
+  appearance: none;
+  border: 2px solid var(--border-color);
+  border-radius: 0.25rem;
+  background-color: var(--bg-primary);
+  flex-shrink: 0;
+  margin-top: 0.125rem;
+  position: relative;
+}
+
+.checkbox:checked {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+.checkbox:checked::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 0.75rem;
+  height: 0.75rem;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath fill='white' d='M13.5 4.5L6 12l-4.5-4.5L3 6l3 3 6.5-6.5z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+}
+
+.checkbox:focus-visible {
+  outline: 2px solid var(--focus-color);
+  outline-offset: 2px;
+  border-color: var(--focus-color);
+}
+
+.checkbox:focus:not(:focus-visible) {
+  outline: none;
+}
+
+.checkbox:hover:not(:disabled) {
+  border-color: var(--color-primary);
+}
+
+.checkbox:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  background-color: var(--bg-secondary);
+}
+
+.checkbox:disabled + .label {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.label {
+  font-size: 1rem;
+  font-weight: 400;
+  color: var(--text-primary);
+  line-height: 1.5;
+  cursor: pointer;
+  user-select: none;
+  flex: 1;
+}
+
+.checkboxWrapper:has(.checkbox:disabled) {
+  cursor: not-allowed;
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  .checkbox {
+    border-width: 3px;
+  }
+
+  .checkbox:focus-visible {
+    outline-width: 3px;
+  }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  .checkbox {
+    transition: none;
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .checkbox {
+    width: 1.125rem;
+    height: 1.125rem;
+  }
+
+  .label {
+    font-size: 0.9375rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .checkbox {
+    width: 1rem;
+    height: 1rem;
+  }
+
+  .label {
+    font-size: 0.875rem;
+  }
+
+  .checkboxWrapper {
+    gap: 0.5rem;
+  }
+}
+

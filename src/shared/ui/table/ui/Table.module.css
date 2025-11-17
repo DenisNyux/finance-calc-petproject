@@ -1,0 +1,119 @@
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid var(--border-color);
+  font-family: var(--font-primary);
+  color: var(--text-primary);
+}
+
+/* Стили для заголовков таблицы */
+.table thead {
+  background-color: var(--bg-secondary);
+}
+
+.table th {
+  padding: 0.75rem;
+  text-align: left;
+  font-weight: 600;
+  color: var(--text-primary);
+  border-right: 1px solid var(--border-color);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.table th:last-child {
+  border-right: none;
+}
+
+/* Стили для тела таблицы */
+.table tbody tr {
+  border-bottom: 1px solid var(--border-color);
+}
+
+.table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.table td {
+  padding: 0.75rem;
+  border-right: 1px solid var(--border-color);
+  color: var(--text-primary);
+}
+
+.table td:last-child {
+  border-right: none;
+}
+
+/* Фокус для ячеек таблицы для навигации скринридером */
+.table th:focus-visible,
+.table td:focus-visible {
+  outline: 2px solid var(--focus-color);
+  outline-offset: -2px;
+  background-color: var(--bg-secondary);
+  z-index: 1;
+  position: relative;
+}
+
+.table th {
+  cursor: default;
+}
+
+.table td {
+  cursor: default;
+}
+
+/* Выравнивание текста справа для числовых колонок */
+.table th[style*='text-align: right'],
+.table td[style*='text-align: right'] {
+  text-align: right;
+}
+
+/* Адаптивность для мобильных устройств */
+@media (max-width: 768px) {
+  .table {
+    font-size: 0.875rem;
+  }
+
+  .table th,
+  .table td {
+    padding: 0.5rem;
+  }
+}
+
+/* Поддержка высокого контраста */
+@media (prefers-contrast: high) {
+  .table {
+    border-width: 2px;
+  }
+
+  .table th,
+  .table td {
+    border-width: 2px;
+  }
+}
+
+/* Фокус для доступности */
+.table:focus-visible {
+  outline: 2px solid var(--focus-color);
+  outline-offset: 2px;
+  border-radius: 0.25rem;
+}
+
+/* Стили для caption */
+.table caption {
+  padding: 0.5rem;
+  font-weight: 600;
+  text-align: left;
+}
+
+.table caption.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+

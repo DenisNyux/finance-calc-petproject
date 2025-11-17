@@ -1,0 +1,98 @@
+.box {
+  display: flex;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Direction */
+.direction-row {
+  flex-direction: row;
+}
+
+.direction-column {
+  flex-direction: column;
+}
+
+.direction-row-reverse {
+  flex-direction: row-reverse;
+}
+
+.direction-column-reverse {
+  flex-direction: column-reverse;
+}
+
+@media (max-width: 768px) {
+  .direction-row {
+    flex-direction: column;
+  }
+
+  .direction-row-reverse {
+    flex-direction: column-reverse;
+  }
+}
+
+/* Padding */
+.padding-none {
+  padding: 0;
+}
+
+.padding-small {
+  padding: 0.5rem;
+}
+
+.padding-medium {
+  padding: 1rem;
+}
+
+.padding-large {
+  padding: 1.5rem;
+}
+
+/* Spacing between children */
+.spacing-none {
+  gap: 0;
+}
+
+.spacing-small {
+  gap: 0.5rem;
+}
+
+.spacing-medium {
+  gap: 1rem;
+}
+
+.spacing-large {
+  gap: 1.5rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .padding-medium {
+    padding: 0.75rem;
+  }
+
+  .padding-large {
+    padding: 1rem;
+  }
+
+  .spacing-medium {
+    gap: 0.75rem;
+  }
+
+  .spacing-large {
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .padding-medium,
+  .padding-large {
+    padding: 0.5rem;
+  }
+
+  .spacing-medium,
+  .spacing-large {
+    gap: 0.5rem;
+  }
+}
+

@@ -1,0 +1,36 @@
+.footer {
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-color);
+  margin-top: 2rem;
+  padding-bottom: 2rem;
+}
+
+.text {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .footer {
+    margin-top: 1.5rem;
+    padding-top: 0.75rem;
+  }
+
+  .text {
+    font-size: 0.8125rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer {
+    margin-top: 1rem;
+    padding-top: 0.5rem;
+  }
+
+  .text {
+    font-size: 0.75rem;
+  }
+}
+

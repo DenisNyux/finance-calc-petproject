@@ -1,0 +1,36 @@
+.text {
+  font-family: var(--font-primary);
+  color: var(--text-primary);
+  line-height: 1.5;
+}
+
+/* Фокус для доступности (только при навигации с клавиатуры) */
+.text:focus-visible {
+  outline: 2px solid var(--focus-color);
+  outline-offset: 2px;
+  border-radius: 0.25rem;
+}
+
+/* Для inline элементов outline не должен ломать layout */
+.text[role="text"]:focus-visible {
+  display: inline-block;
+}
+
+/* Адаптивность для мобильных устройств */
+@media (max-width: 768px) {
+  .text {
+    font-size: 0.875rem;
+  }
+}
+
+/* Поддержка высокого контраста */
+@media (prefers-contrast: high) {
+  .text {
+    font-weight: 500;
+  }
+
+  .text:focus-visible {
+    outline-width: 3px;
+  }
+}
+

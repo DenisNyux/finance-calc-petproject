@@ -1,0 +1,13 @@
+.listItem {
+  margin: 0;
+  padding: 0;
+  line-height: 1.5;
+}
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+  .listItem {
+    font-size: 0.9375rem;
+  }
+}
+
